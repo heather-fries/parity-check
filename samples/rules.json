@@ -1,0 +1,20 @@
+{
+  "key": ["CLM-ID"],
+  "fields": {
+    "CLM-ID":       {"new_name": "claim_id"},
+    "MBI":          {"new_name": "mbi"},
+    "CLM-TYPE":     {"new_name": "claim_type"},
+    "FROM-DT":      {"new_name": "from_date", "type": "date", "legacy_format": "%Y%m%d", "new_format": "%Y-%m-%d"},
+    "THRU-DT":      {"new_name": "thru_date", "type": "date", "legacy_format": "%Y%m%d", "new_format": "%Y-%m-%d"},
+    "PROVIDER-NPI": {"new_name": "provider_npi", "type": "integer"},
+    "HCPCS-CD":     {"new_name": "hcpcs_code", "trim": true},
+    "UNITS":        {"new_name": "units", "type": "integer"},
+    "BILLED-AMT":   {"new_name": "billed_amount", "type": "decimal", "tolerance": "0.00"},
+    "PAID-AMT":     {"new_name": "paid_amount", "type": "decimal", "tolerance": "0.00"},
+    "CLM-STATUS":   {"new_name": "claim_status"},
+    "DX-CD-1":      {"new_name": "dx_code_1"},
+    "DX-CD-2":      {"new_name": "dx_code_2"},
+    "DX-CD-3":      {"new_name": "dx_code_3"},
+    "DX-CD-4":      {"new_name": "dx_code_4"}
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": ["SA-BENE-ID", "SA-HCPCS-CODE", "SEG-NO"],
+  "fields": {
+    "SA-BENE-ID":      {"new_name": "bene_id"},
+    "SA-HCPCS-CODE":   {"new_name": "hcpcs_code"},
+    "SA-RISK-IND":     {"new_name": "risk_ind"},
+    "SA-SEG-COUNT":    {"new_name": "seg_count", "type": "integer"},
+    "SEG-NO":          {"new_name": "seg_no", "type": "integer"},
+    "SA-MOD-TYPE":     {"new_name": "mod_type"},
+    "SA-SVC-DATE":     {"new_name": "svc_date", "type": "date", "legacy_format": "%Y%j", "new_format": "%Y-%m-%d"},
+    "SA-CLAIM-TYPE":   {"new_name": "claim_type"},
+    "SA-SERV-TYPE":    {"new_name": "serv_type"},
+    "SA-UNITS":        {"new_name": "units", "type": "integer", "low_values_as": "blank"},
+    "SA-OVERRIDE-IND": {"new_name": "override_ind", "low_values_as": "blank"}
+  }
+}

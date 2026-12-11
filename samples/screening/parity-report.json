@@ -1,0 +1,107 @@
+{
+  "passed": false,
+  "legacy_count": 757,
+  "new_count": 756,
+  "matched": 755,
+  "identical": 745,
+  "missing_in_new": [
+    "3C08CT3UA28|G0104|6",
+    "9F97Q20VF19|77067|2"
+  ],
+  "extra_in_new": [
+    "2NV8E83YY86|Q0091|79"
+  ],
+  "duplicate_keys": {
+    "legacy": [],
+    "new": []
+  },
+  "by_category": {
+    "date_format": 2,
+    "value_mismatch": 3,
+    "null_vs_value": 5
+  },
+  "by_field": {
+    "SA-SVC-DATE": {
+      "date_format": 2,
+      "value_mismatch": 3
+    },
+    "SA-RISK-IND": {
+      "null_vs_value": 2
+    },
+    "SA-UNITS": {
+      "null_vs_value": 3
+    }
+  },
+  "diffs": [
+    {
+      "key": "3A81V10PD54|G0439|1",
+      "field": "SA-SVC-DATE",
+      "legacy": "2006306",
+      "new": "2006306",
+      "category": "date_format"
+    },
+    {
+      "key": "4T10EC8UP26|G0121|6",
+      "field": "SA-SVC-DATE",
+      "legacy": "2023018",
+      "new": "2023-01-19",
+      "category": "value_mismatch"
+    },
+    {
+      "key": "3J33MY6TT04|77063|4",
+      "field": "SA-RISK-IND",
+      "legacy": "H",
+      "new": "",
+      "category": "null_vs_value"
+    },
+    {
+      "key": "8YG6W77TE09|G0439|3",
+      "field": "SA-SVC-DATE",
+      "legacy": "2024217",
+      "new": "2024217",
+      "category": "date_format"
+    },
+    {
+      "key": "9EA1H53DP60|G0105|1",
+      "field": "SA-SVC-DATE",
+      "legacy": "2010190",
+      "new": "2010-07-10",
+      "category": "value_mismatch"
+    },
+    {
+      "key": "2T50TW8UM54|G0121|1",
+      "field": "SA-UNITS",
+      "legacy": "X'00'",
+      "new": "0",
+      "category": "null_vs_value"
+    },
+    {
+      "key": "9JC3MP4XJ52|77067|1",
+      "field": "SA-UNITS",
+      "legacy": "X'00'",
+      "new": "0",
+      "category": "null_vs_value"
+    },
+    {
+      "key": "4G21MK5QN33|G0105|6",
+      "field": "SA-RISK-IND",
+      "legacy": "H",
+      "new": "",
+      "category": "null_vs_value"
+    },
+    {
+      "key": "1WQ9KH2XV44|82270|1",
+      "field": "SA-SVC-DATE",
+      "legacy": "2007162",
+      "new": "2007-06-12",
+      "category": "value_mismatch"
+    },
+    {
+      "key": "2E01GP7JQ07|G0121|3",
+      "field": "SA-UNITS",
+      "legacy": "X'00'",
+      "new": "0",
+      "category": "null_vs_value"
+    }
+  ]
+}

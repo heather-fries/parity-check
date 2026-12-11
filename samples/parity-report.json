@@ -1,0 +1,210 @@
+{
+  "passed": false,
+  "legacy_count": 500,
+  "new_count": 499,
+  "matched": 497,
+  "identical": 475,
+  "missing_in_new": [
+    "SYN260000000012",
+    "SYN260000000047",
+    "SYN260000000080"
+  ],
+  "extra_in_new": [
+    "SYN260000900001",
+    "SYN260000900002"
+  ],
+  "duplicate_keys": {
+    "legacy": [],
+    "new": []
+  },
+  "by_category": {
+    "rounding": 5,
+    "date_format": 2,
+    "value_mismatch": 2,
+    "scale": 3,
+    "sign_flip": 2,
+    "null_vs_value": 2,
+    "truncation": 3,
+    "case": 3
+  },
+  "by_field": {
+    "PAID-AMT": {
+      "rounding": 5,
+      "sign_flip": 2
+    },
+    "FROM-DT": {
+      "date_format": 2
+    },
+    "THRU-DT": {
+      "value_mismatch": 2
+    },
+    "BILLED-AMT": {
+      "scale": 3
+    },
+    "UNITS": {
+      "null_vs_value": 2
+    },
+    "DX-CD-1": {
+      "truncation": 3
+    },
+    "CLM-STATUS": {
+      "case": 3
+    }
+  },
+  "diffs": [
+    {
+      "key": "SYN260000000050",
+      "field": "PAID-AMT",
+      "legacy": "3862.97",
+      "new": "3862.98",
+      "category": "rounding"
+    },
+    {
+      "key": "SYN260000000057",
+      "field": "FROM-DT",
+      "legacy": "20260609",
+      "new": "20260609",
+      "category": "date_format"
+    },
+    {
+      "key": "SYN260000000069",
+      "field": "PAID-AMT",
+      "legacy": "5552.44",
+      "new": "5552.45",
+      "category": "rounding"
+    },
+    {
+      "key": "SYN260000000086",
+      "field": "THRU-DT",
+      "legacy": "20260121",
+      "new": "2026-01-22",
+      "category": "value_mismatch"
+    },
+    {
+      "key": "SYN260000000144",
+      "field": "BILLED-AMT",
+      "legacy": "7797.58",
+      "new": "779758.00",
+      "category": "scale"
+    },
+    {
+      "key": "SYN260000000161",
+      "field": "PAID-AMT",
+      "legacy": "5678.78",
+      "new": "5678.79",
+      "category": "rounding"
+    },
+    {
+      "key": "SYN260000000190",
+      "field": "PAID-AMT",
+      "legacy": "-1716.69",
+      "new": "1716.69",
+      "category": "sign_flip"
+    },
+    {
+      "key": "SYN260000000231",
+      "field": "UNITS",
+      "legacy": "10",
+      "new": "",
+      "category": "null_vs_value"
+    },
+    {
+      "key": "SYN260000000244",
+      "field": "PAID-AMT",
+      "legacy": "1895.32",
+      "new": "1895.33",
+      "category": "rounding"
+    },
+    {
+      "key": "SYN260000000277",
+      "field": "DX-CD-1",
+      "legacy": "Z0000  ",
+      "new": "Z000",
+      "category": "truncation"
+    },
+    {
+      "key": "SYN260000000293",
+      "field": "UNITS",
+      "legacy": "9",
+      "new": "",
+      "category": "null_vs_value"
+    },
+    {
+      "key": "SYN260000000321",
+      "field": "PAID-AMT",
+      "legacy": "-2034.81",
+      "new": "2034.81",
+      "category": "sign_flip"
+    },
+    {
+      "key": "SYN260000000324",
+      "field": "FROM-DT",
+      "legacy": "20260402",
+      "new": "20260402",
+      "category": "date_format"
+    },
+    {
+      "key": "SYN260000000372",
+      "field": "CLM-STATUS",
+      "legacy": "P",
+      "new": "p",
+      "category": "case"
+    },
+    {
+      "key": "SYN260000000384",
+      "field": "PAID-AMT",
+      "legacy": "6605.40",
+      "new": "6605.41",
+      "category": "rounding"
+    },
+    {
+      "key": "SYN260000000403",
+      "field": "CLM-STATUS",
+      "legacy": "A",
+      "new": "a",
+      "category": "case"
+    },
+    {
+      "key": "SYN260000000406",
+      "field": "CLM-STATUS",
+      "legacy": "P",
+      "new": "p",
+      "category": "case"
+    },
+    {
+      "key": "SYN260000000423",
+      "field": "DX-CD-1",
+      "legacy": "Z0000  ",
+      "new": "Z000",
+      "category": "truncation"
+    },
+    {
+      "key": "SYN260000000465",
+      "field": "DX-CD-1",
+      "legacy": "Z0000  ",
+      "new": "Z000",
+      "category": "truncation"
+    },
+    {
+      "key": "SYN260000000468",
+      "field": "BILLED-AMT",
+      "legacy": "1427.50",
+      "new": "142750.00",
+      "category": "scale"
+    },
+    {
+      "key": "SYN260000000486",
+      "field": "THRU-DT",
+      "legacy": "20260915",
+      "new": "2026-09-16",
+      "category": "value_mismatch"
+    },
+    {
+      "key": "SYN260000000497",
+      "field": "BILLED-AMT",
+      "legacy": "3717.81",
+      "new": "371781.00",
+      "category": "scale"
+    }
+  ]
+}

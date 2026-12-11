@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+# Reports you generate locally (the sample report in samples/ is committed on purpose)
+/parity-report.*
+/samples/legacy_claims_readable.csv
